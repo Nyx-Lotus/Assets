@@ -52,9 +52,11 @@ DNS_IP="$(getent ahostsv4 "$DOMAIN" | awk 'NR==1{print $1}' || true)"
 note "DNS: $DOMAIN -> ${DNS_IP:-nothing yet}$([ -n "$EXT_IP" ] && [ "$DNS_IP" = "$EXT_IP" ] && echo ' (matches this VM)' || echo " (this VM is ${EXT_IP:-?})")"
 
 export DEBIAN_FRONTEND=noninteractive
-echo "Installing packages…"
-apt-get update -qq
-apt-get install -y -qq curl ca-certificates tar gzip gnupg >/dev/null
+# Debian's automatic updates can hold apt's lock for a while on a fresh VM: wait for it instead of failing.
+APT=(apt-get -o DPkg::Lock::Timeout=900 -o Acquire::Retries=3)
+echo "Installing packages… (if Debian is busy updating itself, this waits for it)"
+"${APT[@]}" update -qq
+"${APT[@]}" install -y -qq curl ca-certificates tar gzip gnupg >/dev/null
 
 # ───────────── swap (an e2-micro has 1 GB of RAM) ─────────────
 if [ "$(free -m | awk '/^Swap:/{print $2}')" = "0" ]; then
@@ -97,8 +99,9 @@ if [ "$(id -un)" = mvsync ]; then exec env MVSYNC_CONFIG=/etc/mvsync/config.json
 exec sudo -u mvsync env MVSYNC_CONFIG=/etc/mvsync/config.json /opt/dotnet/dotnet /opt/mvsync/app/mvsync.dll "$@"
 EOF
 chmod 755 /usr/local/bin/mvsync
-FIRST_RUN=""
-if [ ! -f /etc/mvsync/config.json ]; then FIRST_RUN="$(mvsync init "$DOMAIN")"; else mvsync init "$DOMAIN" >/dev/null; fi
+# The first run's owner code and web password go to a root-only file right away, so a run that stops later still shows them next time.
+SECRETS=/root/mvsync-first-run.txt
+if [ ! -f /etc/mvsync/config.json ]; then (umask 077; mvsync init "$DOMAIN" > "$SECRETS"); else mvsync init "$DOMAIN" >/dev/null; fi
 
 cat > /etc/systemd/system/mvsync.service <<'EOF'
 [Unit]
@@ -136,7 +139,7 @@ if ! command -v caddy >/dev/null; then
   curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/gpg.key' | gpg --dearmor --yes -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
   curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt' > /etc/apt/sources.list.d/caddy-stable.list
   chmod o+r /usr/share/keyrings/caddy-stable-archive-keyring.gpg /etc/apt/sources.list.d/caddy-stable.list
-  apt-get update -qq && apt-get install -y -qq caddy >/dev/null
+  "${APT[@]}" update -qq && "${APT[@]}" install -y -qq caddy >/dev/null
 fi
 cat > /etc/caddy/Caddyfile <<EOF
 $DOMAIN {
@@ -160,10 +163,11 @@ else note "HTTPS https://$DOMAIN: not yet. Caddy says: $(journalctl -u caddy -n 
 note "Services: mvsync $(systemctl is-active mvsync), caddy $(systemctl is-active caddy); memory in use $(free -m | awk '/^Mem:/{print $3" MB"}')"
 
 print_report
-if [ -n "$FIRST_RUN" ]; then
+if [ -s "$SECRETS" ]; then
   echo
   echo "These two are yours. Keep them (a password manager is ideal); you don't need to send them to Claude:"
-  echo "$FIRST_RUN"
+  cat "$SECRETS"
+  rm -f "$SECRETS"
 fi
 echo
 echo "Web page: https://$DOMAIN/admin    Commands: mvsync status | mvsync password | mvsync owner-code | mvsync backup"
