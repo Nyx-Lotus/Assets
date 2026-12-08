@@ -54,7 +54,7 @@ note "DNS: $DOMAIN -> ${DNS_IP:-nothing yet}$([ -n "$EXT_IP" ] && [ "$DNS_IP" = 
 export DEBIAN_FRONTEND=noninteractive
 echo "Installing packages…"
 apt-get update -qq
-apt-get install -y -qq curl ca-certificates tar gzip debian-keyring debian-archive-keyring apt-transport-https gnupg >/dev/null
+apt-get install -y -qq curl ca-certificates tar gzip gnupg >/dev/null
 
 # ───────────── swap (an e2-micro has 1 GB of RAM) ─────────────
 if [ "$(free -m | awk '/^Swap:/{print $2}')" = "0" ]; then
