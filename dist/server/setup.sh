@@ -94,7 +94,12 @@ else
 fi
 cat > /usr/local/bin/mvsync <<'EOF'
 #!/usr/bin/env bash
-# mvsync status | password | owner-code | backup
+# mvsync status | password | owner-code | backup | update
+if [ "${1:-}" = update ]; then
+  DOMAIN="$(awk 'NR==1{print $1}' /etc/caddy/Caddyfile)"
+  curl -fsSL "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/server/setup.sh?t=$(date +%s)" | sudo bash -s -- "$DOMAIN"
+  exit
+fi
 if [ "$(id -un)" = mvsync ]; then exec env MVSYNC_CONFIG=/etc/mvsync/config.json /opt/dotnet/dotnet /opt/mvsync/app/mvsync.dll "$@"; fi
 exec sudo -u mvsync env MVSYNC_CONFIG=/etc/mvsync/config.json /opt/dotnet/dotnet /opt/mvsync/app/mvsync.dll "$@"
 EOF
@@ -170,4 +175,4 @@ if [ -s "$SECRETS" ]; then
   rm -f "$SECRETS"
 fi
 echo
-echo "Web page: https://$DOMAIN/admin    Commands: mvsync status | mvsync password | mvsync owner-code | mvsync backup"
+echo "Web page: https://$DOMAIN/admin    Commands: mvsync status | mvsync password | mvsync owner-code | mvsync backup | mvsync update"
