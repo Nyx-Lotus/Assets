@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.3.0",
-    "TestingAssemblyVersion": "0.70.4.0",
+    "TestingAssemblyVersion": "0.70.5.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1797629143,
+    "LastUpdate": 1797632134,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.4/latest.zip",
-    "TestingChangelog": "Work orders can craft and gather (with Craft % and Gather gil sliders, recipe trees, and source overrides). Gather & Chill replaces GatherBuddy Reborn on both Housing and Work orders."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.5/latest.zip",
+    "TestingChangelog": "Import Artisan crafting lists (JSON) on Work orders, resolving recipes to items and total quantities (crafts x yield). Also includes 0.70.4: Work order craft/gather planning and Gather & Chill support on Housing and Work orders."
   }
 ]
