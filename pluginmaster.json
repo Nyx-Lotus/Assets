@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.3.0",
-    "TestingAssemblyVersion": "0.70.5.0",
+    "TestingAssemblyVersion": "0.70.6.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1797632134,
+    "LastUpdate": 1797635293,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.5/latest.zip",
-    "TestingChangelog": "Import Artisan crafting lists (JSON) on Work orders, resolving recipes to items and total quantities (crafts x yield). Also includes 0.70.4: Work order craft/gather planning and Gather & Chill support on Housing and Work orders."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.6/latest.zip",
+    "TestingChangelog": "Replace built-in NPC vendor buying on Housing and Work orders with Knightshopper (IPC v8), add a Knightshopper + MappingTheRealm vendor discovery pass for allied society and special-currency vendors (enable both IPC switches and allow MarketVoyager in Knightshopper), and prefer MogVault over Allagan Tools for retainer counts. Also includes 0.70.5 (Import Artisan) and 0.70.4 (Work order craft/gather + Gather & Chill)."
   }
 ]
