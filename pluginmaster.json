@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.3.0",
-    "TestingAssemblyVersion": "0.70.7.0",
+    "TestingAssemblyVersion": "0.70.8.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1797636380,
+    "LastUpdate": 1797715949,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.7/latest.zip",
-    "TestingChangelog": "Add a Dependencies tab in Settings showing required and optional companion plugins with live status pills and hover details. Also includes 0.70.6 (Knightshopper vendors + MogVault retainer counts), 0.70.5 (Import Artisan), and 0.70.4 (Work order craft/gather + Gather & Chill)."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.8/latest.zip",
+    "TestingChangelog": "Check live currency balances (Company Seals, Scrips, Bicolor Gemstones, etc.) and swap unaffordable marketable items to the marketboard; scope MogVault retainer counts strictly to the current character with per-retainer tooltips and post-collect refresh; auto-open nearby summoning bells when collecting; and add Pause/Resume for Work orders. Also includes 0.70.7 (Dependencies tab), 0.70.6 (Knightshopper + MogVault), 0.70.5 (Import Artisan), and 0.70.4 (Work order craft/gather + Gather & Chill)."
   }
 ]
