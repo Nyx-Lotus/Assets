@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.3.0",
-    "TestingAssemblyVersion": "0.70.13.0",
+    "TestingAssemblyVersion": "0.70.14.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1797730915,
+    "LastUpdate": 1797731739,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.3/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.13/latest.zip",
-    "TestingChangelog": "Reorder Work order and Housing jobs to buy before gathering (Plan -> Retainers -> Buy -> Gather -> Craft -> Done) so purchases happen while estimates are fresh, automatically return to your home world before gathering, re-buy skipped gathering shortfalls, and craft ready recipes between timed node windows. Also includes 0.70.12 (open-world field zone timed node scan fix), 0.70.11 (once-per-window tracking & replanning), 0.70.10 (timed gatherable rules & interleaving), 0.70.9 (planned retainer collection + On retainers card), 0.70.8 (currency balance checks, bell auto-open, Pause/Resume), 0.70.7 (Dependencies tab), 0.70.6 (Knightshopper + MogVault), 0.70.5 (Import Artisan), and 0.70.4 (Work order craft/gather + Gather & Chill)."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.14/latest.zip",
+    "TestingChangelog": "Fetch the live whole-stack marketboard quote before the single upfront Approve prompt (showing the combined NPC + live board total) and reuse that quote right after Knightshopper finishes NPC purchases so there is no redundant mid-run confirmation stop, and fix elapsed-time log formatting for Knightshopper and Gather & Chill. Also includes 0.70.13 (buy before gathering; craft between timed nodes), 0.70.12 (open-world field zone timed node scan fix), 0.70.11 (once-per-window tracking & replanning), 0.70.10 (timed gatherable rules & interleaving), 0.70.9 (planned retainer collection + On retainers card), 0.70.8 (currency balance checks, bell auto-open, Pause/Resume), 0.70.7 (Dependencies tab), 0.70.6 (Knightshopper + MogVault), 0.70.5 (Import Artisan), and 0.70.4 (Work order craft/gather + Gather & Chill)."
   }
 ]
