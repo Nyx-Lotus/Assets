@@ -146,15 +146,34 @@ if ! command -v caddy >/dev/null; then
   chmod o+r /usr/share/keyrings/caddy-stable-archive-keyring.gpg /etc/apt/sources.list.d/caddy-stable.list
   "${APT[@]}" update -qq && "${APT[@]}" install -y -qq caddy >/dev/null
 fi
-cat > /etc/caddy/Caddyfile <<EOF
+# Other services on this VM can have their own address: one file each in /etc/caddy/sites, picked up by the import line.
+# The import has to stay at the bottom, because "mvsync update" reads this server's domain from line 1.
+# Caddy only takes new settings on a reload, and keeps the old ones if that fails. So the new file is checked first, and a
+# running Caddy is never restarted here: with a mistake in any file, a restart would take every site down.
+mkdir -p /etc/caddy/sites
+cat > /etc/caddy/Caddyfile.new <<EOF
 $DOMAIN {
 	encode gzip
 	header -Server
 	reverse_proxy 127.0.0.1:5199
 }
+
+import /etc/caddy/sites/*.caddy
 EOF
 systemctl enable caddy >/dev/null 2>&1
-systemctl reload caddy 2>/dev/null || systemctl restart caddy
+if ! CADDY_CHECK="$(caddy validate --config /etc/caddy/Caddyfile.new --adapter caddyfile 2>&1)"; then
+  rm -f /etc/caddy/Caddyfile.new
+  note "Caddy: REFUSED the new settings, so nothing about it was changed: $(tail -1 <<< "$CADDY_CHECK" | cut -c1-300)"
+else
+  if [ -f /etc/caddy/Caddyfile ]; then cp -p /etc/caddy/Caddyfile /etc/caddy/Caddyfile.previous; fi
+  mv /etc/caddy/Caddyfile.new /etc/caddy/Caddyfile
+  if ! systemctl is-active --quiet caddy; then
+    systemctl restart caddy || note "Caddy: didn't start (see: journalctl -u caddy -n 50)"
+  elif ! systemctl reload caddy; then
+    if [ -f /etc/caddy/Caddyfile.previous ]; then cp -p /etc/caddy/Caddyfile.previous /etc/caddy/Caddyfile; fi
+    note "Caddy: couldn't load the new settings, so it keeps running with the old ones (see: journalctl -u caddy -n 50)"
+  fi
+fi
 note "Caddy: $(caddy version | awk '{print $1}')"
 
 # ───────────── does it answer? ─────────────
