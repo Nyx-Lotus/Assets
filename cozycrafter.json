@@ -4,7 +4,7 @@
     "Name": "CozyCrafter",
     "InternalName": "CozyCrafter",
     "AssemblyVersion": "0.1.0.0",
-    "Description": "Put items, a Teamcraft or Artisan list, or a free company workshop project on a list. CozyCrafter works out the cheapest way to get everything, from gathering, NPC vendors, crafting and the marketboard. This version only plans: it does nothing in the game.",
+    "Description": "Put items, a Teamcraft or Artisan list, or a free company workshop project on a list. CozyCrafter works out the cheapest way to get everything, from gathering, NPC vendors, crafting and the marketboard. Press Start and it does the work, with the help of the plugins you have for gathering, shopping and crafting. It shows you the total before it buys anything.",
     "ApplicableVersion": "any",
     "Tags": [
       "crafting",
@@ -17,16 +17,16 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Plan a crafting list: what to gather, buy, craft, and what it costs.",
+    "Punchline": "Put items on a list, and it gathers, buys and crafts them the cheapest way.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "LastUpdate": 1798266611,
-    "TestingAssemblyVersion": "0.1.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.0/latest.zip",
+    "LastUpdate": 1798313242,
+    "TestingAssemblyVersion": "0.2.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- First testing version: it plans and prices a crafting list, and does nothing in the game yet.\n- Lists: type items, paste a Teamcraft or Artisan list, or add free company workshop projects and click the phases that are already built.\n- Plans: the cheapest mix of gathering, NPC vendors, special currencies, crafting and the marketboard, for every part.\n- Click a source to get an item another way. Choices are saved with the list.\n- Open it with /cozycrafter or /ccr.",
+    "TestingChangelog": "- Start: CozyCrafter now carries a list out. It takes what you need from your retainers, buys from vendors and the marketboard, gathers, and crafts, and repairs your gear when it's worn.\n- None of this has been tried in the game before. Start with test mode (in Settings), then a small, cheap list.\n- You approve the total before anything is bought. It asks again before it goes over that and your wiggle room.\n- Pause, Stop and Resume: each list saves its job, so it can go on after a reload or a restart.\n- Test mode makes the trips to your bell and crafting spot and gets a real quote. It buys, moves and crafts nothing.\n- Buying on the marketboard needs CozyMarket. In Knightshopper, turn on both IPC permission switches and add CozyCrafter to its allowed plugins.",
     "IsTestingExclusive": true
   }
 ]
