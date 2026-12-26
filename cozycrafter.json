@@ -1,0 +1,32 @@
+[
+  {
+    "Author": "CozyCrafter contributors",
+    "Name": "CozyCrafter",
+    "InternalName": "CozyCrafter",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Put items, a Teamcraft or Artisan list, or a free company workshop project on a list. CozyCrafter works out the cheapest way to get everything, from gathering, NPC vendors, crafting and the marketboard. This version only plans: it does nothing in the game.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "crafting",
+      "gathering",
+      "workshop",
+      "universalis"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Plan a crafting list: what to gather, buy, craft, and what it costs.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
+    "LastUpdate": 1798266611,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "TestingDalamudApiLevel": 15,
+    "TestingChangelog": "- First testing version: it plans and prices a crafting list, and does nothing in the game yet.\n- Lists: type items, paste a Teamcraft or Artisan list, or add free company workshop projects and click the phases that are already built.\n- Plans: the cheapest mix of gathering, NPC vendors, special currencies, crafting and the marketboard, for every part.\n- Click a source to get an item another way. Choices are saved with the list.\n- Open it with /cozycrafter or /ccr.",
+    "IsTestingExclusive": true
+  }
+]
