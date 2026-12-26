@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.23.0",
-    "TestingAssemblyVersion": "0.70.23.0",
+    "TestingAssemblyVersion": "0.70.24.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798242075,
+    "LastUpdate": 1798245871,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.23/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.23/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.23/latest.zip",
-    "TestingChangelog": "- Resume knows what was already spent: pressing Stop while a whole-design Housing job was buying on the marketboard lost that run's gil from the saved job, so Resume thought more of your approved amount was left than there was. The spending is now saved when the job stops, ends with an error, or the plugin closes. If a stack was still being verified when you pressed Stop, it's added once the game confirms it.\n\nFrom 0.70.22:\n- Automatic gear repair (new, on by default): before crafting, and before and after gathering, CozyMarket checks the gear you're wearing. If a piece is at 50% or lower, it opens the game's own Repair window and uses Repair All, which spends Dark Matter from your bags. If it can't repair (no Dark Matter, or your crafter level is too low), the job pauses and tells you. Turn it off or change the percentage under Settings → Work orders or Settings → Housing, in Gear repair. The gathering check looks at whatever gear you have on at that moment.\n- Knightshopper retries no longer buy twice: Retry, and Board / By hand, now only ask for what's still missing. Before, a retry added the full amount on top of what had already been bought.\n- Crystal counts survive a MogVault hiccup: if MogVault doesn't answer, or doesn't list the character, the last known retainer counts stay. Before, they were saved as none. A real zero still saves as zero.\n- Quick Synth can't hang any more: if its window closes early (full bags, no materials left, Esc), the job moves on after half a second, counts what was really made from your bags, and gives up waiting after 15 seconds.\n- What's left, Pause and Stop show while the first board quote loads. Before, the job bar had no buttons then.\n- Items that are both on your list and an ingredient come out of your retainers: only as many as the other recipes need; the finished ones stay there.\n- A plan with a missing price no longer looks cheap: when the board has too few of a material, CozyMarket now picks a plan it can price in full (such as crafting it) over one with a gap counted as 0 gil.\n- \"Count my bags\" off is respected all the way through: jobs take the full amount out of retainers, leave HQ items there when HQ is off, and don't craft with items you wanted left alone.\n- Pausing in the middle of a purchase keeps count of it: a stack that was already sent is added to the run once the game confirms it, so Resume doesn't buy it again and the gil adds up. Resume waits for that check to finish.\n\nAlso includes everything in testing versions 0.70.4 to 0.70.21."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.24/latest.zip",
+    "TestingChangelog": "- Work order, the list gets the space: it should show about six rows at the normal window size instead of two. How the list is bought (crafting, gathering, counting bags and retainers, shopping area, NPC vendors) is one line under the add bar; click it to change any of it. The steps sit above the list, and the budget and buttons are one row at the bottom.\n- Tooltips wrap to a readable width instead of running across the screen, and the longest are shorter.\n- Less explanation text: each setting is one line with a \"?\" to hover for the explanation, and so are the paragraphs on Schemes, Sync and Settings. Prices, budgets, warnings and errors still show on the page.\n- Rewards pickup says not to open the mailbox while it's waiting for new letters."
   }
 ]
