@@ -22,11 +22,11 @@
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.2/latest.zip",
-    "LastUpdate": 1798412223,
-    "TestingAssemblyVersion": "0.2.2.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.3/latest.zip",
+    "LastUpdate": 1798414495,
+    "TestingAssemblyVersion": "0.2.3.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- Buy timed shows that it worked. It says which items will be bought and when, and the button goes away. Before, it changed the job without a word and stayed there. Its tooltip lists the items, how many, and about what they cost.\n- It never starts a paused job. Only Resume does that.\n- If it's still getting a quote, the timed items go into it. Once a marketboard trip is buying, they come after it, on a trip of their own.",
+    "TestingChangelog": "- Approve any price. A new button next to Approve: that list never asks about gil again. \"Ask about gil again\" takes it back.\n- Never ask about gil, in Settings, does that for every list and skips the first approval too. It tells you the total in chat and starts. CozyMarket still asks before it buys far above an item's usual price.\n- Buy timed counts as your OK. The button shows about what it costs, and that gil is added to what you approved. Before, it asked you again for the same thing.\n- More room for prices that move. Wiggle room is now 30% instead of 10%, unless you had picked another number, and it goes up to 100%.\n- Teleports to NPCs no longer use up what you approved. What NPCs charge is now counted from their prices.",
     "IsTestingExclusive": true
   }
 ]
