@@ -22,11 +22,11 @@
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.0/latest.zip",
-    "LastUpdate": 1798313242,
-    "TestingAssemblyVersion": "0.2.0.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.1/latest.zip",
+    "LastUpdate": 1798411671,
+    "TestingAssemblyVersion": "0.2.1.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- Start: CozyCrafter now carries a list out. It takes what you need from your retainers, buys from vendors and the marketboard, gathers, and crafts, and repairs your gear when it's worn.\n- None of this has been tried in the game before. Start with test mode (in Settings), then a small, cheap list.\n- You approve the total before anything is bought. It asks again before it goes over that and your wiggle room.\n- Pause, Stop and Resume: each list saves its job, so it can go on after a reload or a restart.\n- Test mode makes the trips to your bell and crafting spot and gets a real quote. It buys, moves and crafts nothing.\n- Buying on the marketboard needs CozyMarket. In Knightshopper, turn on both IPC permission switches and add CozyCrafter to its allowed plugins.",
+    "TestingChangelog": "- Fixed: \"Vendors ran several times and nothing changed\". Knightshopper can count what's on your retainers and in your saddlebags as already bought (its \"Use MogVault for total amounts\" setting), so it bought too few. The job now notices and asks for that many more. If a vendor still brings nothing, it gets the item another way.\n- A workshop project's materials end up in your bags. Finished ones on a retainer used to count as had and stay there. Now the job takes them out near the end, so you can hand everything in. Other finished items still stay on the retainer.\n- Wrong retainer records don't leave you short. If a finished item turns out not to be on the retainer, the job gets it another way instead of counting it as had.\n- A job you started before this version keeps the old way until you start the list again.",
     "IsTestingExclusive": true
   }
 ]
