@@ -22,11 +22,11 @@
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.1/latest.zip",
-    "LastUpdate": 1798411671,
-    "TestingAssemblyVersion": "0.2.1.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.2/latest.zip",
+    "LastUpdate": 1798412223,
+    "TestingAssemblyVersion": "0.2.2.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- Fixed: \"Vendors ran several times and nothing changed\". Knightshopper can count what's on your retainers and in your saddlebags as already bought (its \"Use MogVault for total amounts\" setting), so it bought too few. The job now notices and asks for that many more. If a vendor still brings nothing, it gets the item another way.\n- A workshop project's materials end up in your bags. Finished ones on a retainer used to count as had and stay there. Now the job takes them out near the end, so you can hand everything in. Other finished items still stay on the retainer.\n- Wrong retainer records don't leave you short. If a finished item turns out not to be on the retainer, the job gets it another way instead of counting it as had.\n- A job you started before this version keeps the old way until you start the list again.",
+    "TestingChangelog": "- Buy timed shows that it worked. It says which items will be bought and when, and the button goes away. Before, it changed the job without a word and stayed there. Its tooltip lists the items, how many, and about what they cost.\n- It never starts a paused job. Only Resume does that.\n- If it's still getting a quote, the timed items go into it. Once a marketboard trip is buying, they come after it, on a trip of their own.",
     "IsTestingExclusive": true
   }
 ]
