@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.33.0",
-    "TestingAssemblyVersion": "0.70.36.0",
+    "TestingAssemblyVersion": "0.70.37.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798443276,
+    "LastUpdate": 1798444062,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.36/latest.zip",
-    "TestingChangelog": "0.70.36:\n- Dependencies shows each plugin's name in a coloured pill: green for ready, yellow for a problem, grey for off. The text next to it is no longer green, it's shorter, and it isn't cut off. Point at a pill or a description for the details.\n- The specks show through tables again. Dalamud's blur wiped them out even at its lowest strength, so CozyMarket now does its own light blur.\n- Charcoal replaces Espresso: near-black with one orange accent, and flat, with no glows, specks, see-through tables or outlines. If you were on Espresso, you're on Charcoal now.\n- The open tab is outlined instead of having a line above or below it.\n- Miku's washed-out pink is gone. Links like \"Check now\" are small buttons on Miku, and names are white.\n- One font, Outfit, for titles and gil totals too."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.37/latest.zip",
+    "TestingChangelog": "0.70.37:\n- The open tab has a quieter outline in the theme's second colour (teal on Miku, near-white on the others) with a light fill, so pink, orange or gold is only on buttons, switches and counts.\n- Item watch's tabs sit cleanly on the table: the table's edge stops at the open tab instead of running through it."
   }
 ]
