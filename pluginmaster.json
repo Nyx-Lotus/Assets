@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.33.0",
-    "TestingAssemblyVersion": "0.70.34.0",
+    "TestingAssemblyVersion": "0.70.35.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798438331,
+    "LastUpdate": 1798440462,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.34/latest.zip",
-    "TestingChangelog": "0.70.34:\n- The trip window has a new, smaller look, with a table you can see the background through. The main window follows in later versions.\n- Every deal has its own line with its world, a progress bar, how many are bought and what they cost. The count moves while it buys.\n- The route shows the items you're buying on each world, and where a run ended if it stopped early.\n- A paused run can be shrunk to one line but not closed, so Resume is always within reach."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.35/latest.zip",
+    "TestingChangelog": "0.70.35:\n- Every page has the new look: tabs along the top, a smaller window, and tables you can see the colours through.\n- Item watch has a tab per item with deals; the ones that don't fit are under More. Buy all buys what the open tab shows. Your prices are under Watched items.\n- Market search shows each listing's price against the 7-day median.\n- History is one table. Click a run to see what it bought.\n- The pop-up before buying and the deal alert match, with item icons.\n- A running trip shows at the top right with a Stop button.\n- Work order and Housing are hidden while CozyCrafter takes them over. An unfinished Housing job keeps its tab until it's finished or stopped.\n- Settings has a CozyCrafter tab with the limits for purchases it asks for.\n- Highlights are one even colour, with no gradients.\n- In test mode, the trip window shows what it would buy and spend."
   }
 ]
