@@ -22,11 +22,11 @@
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.2.3/latest.zip",
-    "LastUpdate": 1798414495,
-    "TestingAssemblyVersion": "0.2.3.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.3.0/latest.zip",
+    "LastUpdate": 1798423259,
+    "TestingAssemblyVersion": "0.3.0.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- Approve any price. A new button next to Approve: that list never asks about gil again. \"Ask about gil again\" takes it back.\n- Never ask about gil, in Settings, does that for every list and skips the first approval too. It tells you the total in chat and starts. CozyMarket still asks before it buys far above an item's usual price.\n- Buy timed counts as your OK. The button shows about what it costs, and that gil is added to what you approved. Before, it asked you again for the same thing.\n- More room for prices that move. Wiggle room is now 30% instead of 10%, unless you had picked another number, and it goes up to 100%.\n- Teleports to NPCs no longer use up what you approved. What NPCs charge is now counted from their prices.",
+    "TestingChangelog": "- A new window. What a job does, buys and asks is the same as before.\n- More room for your items. Your lists no longer take up the left side. The window opens on your last list, and the arrow beside its name shows all of them, with what each costs and how its job is doing.\n- One line shows what's left to do. Click Retainers, Gather, Board and so on to see only those items. Workshop projects have a view of their own.\n- One Add button for items, both imports and workshop projects.\n- A list can have its own settings. The gear beside its name sets when to craft and gather and in which quality, for that list only.\n- Settings are in four tabs, and what you need to choose is written under a setting instead of hidden in a tooltip.\n- A new look, flatter and more compact, in the same six themes. The Smooth glows setting is gone: there are no glows any more.",
     "IsTestingExclusive": true
   }
 ]
