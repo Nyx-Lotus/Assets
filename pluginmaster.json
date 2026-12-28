@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.33.0",
+    "AssemblyVersion": "0.70.38.0",
     "TestingAssemblyVersion": "0.70.38.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -17,9 +17,9 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798444363,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
+    "LastUpdate": 1798444369,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
     "TestingChangelog": "0.70.38:\n- The open tab is joined to its page. The tab bar is dark except at the open tab, where the page's own colours run up into it, and one line runs around both. Item watch's tabs are joined to their table the same way. This replaces 0.70.37's outline.\n- Rows of choices like Deals / Watched items show the chosen one as a filled box."
   }
