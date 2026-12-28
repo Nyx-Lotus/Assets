@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.38.0",
-    "TestingAssemblyVersion": "0.70.39.0",
+    "TestingAssemblyVersion": "0.70.40.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798448960,
+    "LastUpdate": 1798483381,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.39/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.40/latest.zip",
     "TestingChangelog": "0.70.39:\n- CozyCrafter can ask for HQ only. That's for food and potions: Artisan only eats the quality it's set to. A normal-quality listing is never bought for such a request, however cheap it is, and the price limit comes from HQ sales. CozyCrafter doesn't use it yet; that comes in one of its next versions.\n- To try it now: /cm buytest hq 1 and an item's name gets a quote for HQ only, and /cm buytest buy <gil limit> buys it.\n- Everything else buys as before."
   }
 ]
