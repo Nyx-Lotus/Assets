@@ -22,11 +22,11 @@
     "RepoUrl": "",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.3.1/latest.zip",
-    "LastUpdate": 1798424814,
-    "TestingAssemblyVersion": "0.3.1.0",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozycrafter/v0.3.2/latest.zip",
+    "LastUpdate": 1798425818,
+    "TestingAssemblyVersion": "0.3.2.0",
     "TestingDalamudApiLevel": 15,
-    "TestingChangelog": "- 0.3.1: The \"All items\" button is gone. It only cleared a filter, so on the full list it did nothing. \"Show all\" now appears after the filters while one is on.\n\n0.3.0:\n- A new window. What a job does, buys and asks is the same as before.\n- More room for your items. Your lists no longer take up the left side. The window opens on your last list, and the arrow beside its name shows all of them, with what each costs and how its job is doing.\n- One line shows what's left to do. Click Retainers, Gather, Board and so on to see only those items. Workshop projects have a view of their own.\n- One Add button for items, both imports and workshop projects.\n- A list can have its own settings. The gear beside its name sets when to craft and gather and in which quality, for that list only.\n- Settings are in four tabs, and what you need to choose is written under a setting instead of hidden in a tooltip.\n- A new look, flatter and more compact, in the same six themes. The Smooth glows setting is gone: there are no glows any more.",
+    "TestingChangelog": "- 0.3.2: Two tabs at the top of Lists: All lists, and the list you have open. They replace the arrow, and one click takes you either way.\n- 0.3.1: The \"All items\" button is gone. It only cleared a filter, so on the full list it did nothing. \"Show all\" now appears after the filters while one is on.\n\n0.3.0:\n- A new window. What a job does, buys and asks is the same as before.\n- More room for your items. Your lists no longer take up the left side. The window opens on your last list, and the arrow beside its name shows all of them, with what each costs and how its job is doing.\n- One line shows what's left to do. Click Retainers, Gather, Board and so on to see only those items. Workshop projects have a view of their own.\n- One Add button for items, both imports and workshop projects.\n- A list can have its own settings. The gear beside its name sets when to craft and gather and in which quality, for that list only.\n- Settings are in four tabs, and what you need to choose is written under a setting instead of hidden in a tooltip.\n- A new look, flatter and more compact, in the same six themes. The Smooth glows setting is gone: there are no glows any more.",
     "IsTestingExclusive": true
   }
 ]
