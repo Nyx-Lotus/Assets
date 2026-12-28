@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.32.0",
+    "AssemblyVersion": "0.70.33.0",
     "TestingAssemblyVersion": "0.70.33.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -18,8 +18,8 @@
     "AcceptsFeedback": true,
     "RepoUrl": "",
     "LastUpdate": 1798430091,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.32/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.32/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.33/latest.zip",
     "TestingChangelog": "0.70.33:\n- \"Purchase confirmation did not match\" with a long item name is fixed. The game breaks a long question over two lines, sometimes in the middle of the name, and CozyMarket then didn't find it. It still checks the item, the quantity and the total.\n- When a listing changes while the game asks to confirm, it answers No and picks another one instead of stopping the run.\n\n0.70.32:\n- Congested worlds are skipped: when the game says a world lets no visitors in, a shopping run buys from the next best world right away. Before, it kept trying for 10 minutes and then stopped.\n- An item that only congested worlds sell is put off until the rest is bought. If it still can't be bought, the run says which items and which worlds.\n- Skipped worlds are left out for half an hour, unless nothing else sells what you need.\n- If the world you started on is congested by then, you end up on your home world.\n\n0.70.31:\n- Walking to the aetheryte in Limsa works again: since 0.70.26, CozyMarket tried to walk onto its base, where no path leads, four times before every world change. It now checks that there's a path first, and tries other spots around it.\n- When it can't walk there it says so and goes on right away."
   }
