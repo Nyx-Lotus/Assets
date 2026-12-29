@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.38.0",
-    "TestingAssemblyVersion": "0.70.41.0",
+    "TestingAssemblyVersion": "0.70.42.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798485633,
+    "LastUpdate": 1798512388,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.38/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.41/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.42/latest.zip",
     "TestingChangelog": "0.70.41:\n- Market search has separate 7-day medians for NQ and HQ, for items that come in both.\n- \"Of median\" compares an HQ listing with HQ sales and a normal one with NQ sales. Before, HQ listings were measured against NQ sales and looked overpriced.\n- Watch this item still starts the alert at 70% of the NQ median."
   }
 ]
