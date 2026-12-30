@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.42.0",
-    "TestingAssemblyVersion": "0.70.51.0",
+    "TestingAssemblyVersion": "0.70.52.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798593264,
+    "LastUpdate": 1798594978,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.42/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.42/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.51/latest.zip",
-    "TestingChangelog": "0.70.51:\n- Allagan Tools isn't used anymore. What your retainers hold, their free slots and their gil now only come from MogVault, so without it those counts stop updating.\n- MogVault stays optional: buying and mailing crystals work without it."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.52/latest.zip",
+    "TestingChangelog": "0.70.52:\n- A new page, Selling. Your bags lists what you're carrying with its prices on your home world and sales a day: tick what to put up for sale or what to vendor.\n- Listings lowers what your retainers sell to 1 gil under the cheapest listing that counts, and asks before a big drop.\n- Rules has the retainers it covers, minimum prices, and two vendor rules, both off until you turn them on.\n- It's new: try it with TEST MODE on first (Settings > General).\n- Retainer counts only come from MogVault now. Allagan Tools isn't used anymore."
   }
 ]
