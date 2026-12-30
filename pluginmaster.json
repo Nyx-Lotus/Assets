@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.52.0",
+    "AssemblyVersion": "0.70.53.0",
     "TestingAssemblyVersion": "0.70.53.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -17,9 +17,9 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798595819,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.52/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.52/latest.zip",
+    "LastUpdate": 1798595834,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.53/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.53/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.53/latest.zip",
     "TestingChangelog": "0.70.53:\n- Vendoring no longer gets stuck when the retainer leaves. It says Yes to the game's question about buying items back, and closes the bell.\n- Put up and Vendor are two buttons now, each with its own confirmation."
   }
