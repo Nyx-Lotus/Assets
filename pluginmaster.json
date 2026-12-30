@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.53.0",
+    "AssemblyVersion": "0.70.54.0",
     "TestingAssemblyVersion": "0.70.54.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -17,9 +17,9 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798605324,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.53/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.53/latest.zip",
+    "LastUpdate": 1798605349,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
     "TestingChangelog": "0.70.54:\n- Your bags no longer shows used things as sellable, like furniture that was placed or a submersible part that was fitted. They're hidden with the other unsellable items."
   }
