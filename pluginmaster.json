@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.54.0",
-    "TestingAssemblyVersion": "0.70.54.0",
+    "TestingAssemblyVersion": "0.70.55.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798605349,
+    "LastUpdate": 1798671487,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
-    "TestingChangelog": "0.70.54:\n- Your bags no longer shows used things as sellable, like furniture that was placed or a submersible part that was fitted. They're hidden with the other unsellable items."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.55/latest.zip",
+    "TestingChangelog": "0.70.55:\n- Your bags has one tick per item now, and both Put up and Vendor act on what's ticked, whatever your rules say.\n- Auto-vendor is a button of its own for your vendor rules and what you vendored before. It never takes what's ticked, and asks first.\n- Ignore greens only hides greens that could be sold. Gear that can't be sold, nearly all blues included, is hidden by default."
   }
 ]
