@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.54.0",
-    "TestingAssemblyVersion": "0.70.56.0",
+    "TestingAssemblyVersion": "0.70.57.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798694317,
+    "LastUpdate": 1798702964,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.56/latest.zip",
-    "TestingChangelog": "0.70.56:\n- Fixed: vendoring could go through your items and sell nothing. It now gives the retainer the sell command directly instead of clicking through a menu, tries again if nothing happens, and checks that your gil went up.\n- Fixed: items lost their tick when vendoring failed. They keep it now until they're really sold.\n- Putting up and taking out try again when an item's menu doesn't open."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.57/latest.zip",
+    "TestingChangelog": "0.70.57:\n- New button in Your bags: Turn in greens. It goes to your Grand Company, has AutoRetainer turn in the green and blue gear in your bags, and comes back to where you were.\n- It asks first, and shows what each piece would go for on the board instead.\n- AutoRetainer decides what goes and spends the seals, by its own settings. It needs Sergeant Second Class, AutoRetainer's delivery mode on for the character, and multi mode off."
   }
 ]
