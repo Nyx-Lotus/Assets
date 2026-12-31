@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.54.0",
-    "TestingAssemblyVersion": "0.70.57.0",
+    "TestingAssemblyVersion": "0.70.58.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798702964,
+    "LastUpdate": 1798704857,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.57/latest.zip",
-    "TestingChangelog": "0.70.57:\n- New button in Your bags: Turn in greens. It goes to your Grand Company, has AutoRetainer turn in the green and blue gear in your bags, and comes back to where you were.\n- It asks first, and shows what each piece would go for on the board instead.\n- AutoRetainer decides what goes and spends the seals, by its own settings. It needs Sergeant Second Class, AutoRetainer's delivery mode on for the character, and multi mode off."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.58/latest.zip",
+    "TestingChangelog": "0.70.58:\n- Fixed: loose materia couldn't be vendored, because each one was taken for gear with materia in it. Auto-vendor takes materia too now when it fits your vendor rules.\n- New since 0.70.57: Turn in greens, in Your bags."
   }
 ]
