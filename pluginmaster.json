@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.54.0",
+    "AssemblyVersion": "0.70.59.0",
     "TestingAssemblyVersion": "0.70.59.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -17,9 +17,9 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798738486,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.54/latest.zip",
+    "LastUpdate": 1798738494,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
     "TestingChangelog": "0.70.59:\n- New button in Your bags: Turn in greens. It goes to your Grand Company, has AutoRetainer turn in the green and blue gear in your bags, and comes back to where you were. It asks first.\n- Vendoring sells what you tick again. It could go through the motions and sell nothing.\n- One tick works for both Put up and Vendor, and what you tick by hand can be vendored whatever your vendor rules say.\n- Loose materia can be vendored.\n- Settings > Dependencies says what AutoRetainer and MogVault are used for now."
   }
