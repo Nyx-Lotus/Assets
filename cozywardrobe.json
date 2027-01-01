@@ -1,0 +1,28 @@
+[
+  {
+    "Author": "CozyWardrobe contributors",
+    "Name": "CozyWardrobe",
+    "InternalName": "CozyWardrobe",
+    "AssemblyVersion": "0.0.0.0",
+    "Description": "Open /cozywardrobe to browse loaded characters, select models and save a local porting ZIP. Requires Penumbra. Only export work you own or have permission to use. This testing build does not install or apply mods.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "wardrobe",
+      "equipment",
+      "porting"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Inspect loaded outfits and prepare selected models for fitting.",
+    "AcceptsFeedback": false,
+    "TestingAssemblyVersion": "0.1.0.0",
+    "IsTestingExclusive": true,
+    "TestingDalamudApiLevel": 15,
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.1.0/latest.zip",
+    "TestingChangelog": "0.1.0 - First testing build. Use /cozywardrobe to choose a loaded character, inspect model dependencies and export a local ZIP for fitting. Only export resources you have permission to use.",
+    "LastUpdate": 1798844767
+  }
+]
