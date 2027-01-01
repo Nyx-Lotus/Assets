@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.59.0",
-    "TestingAssemblyVersion": "0.70.59.0",
+    "TestingAssemblyVersion": "0.70.60.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798738494,
+    "LastUpdate": 1798836129,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
-    "TestingChangelog": "0.70.59:\n- New button in Your bags: Turn in greens. It goes to your Grand Company, has AutoRetainer turn in the green and blue gear in your bags, and comes back to where you were. It asks first.\n- Vendoring sells what you tick again. It could go through the motions and sell nothing.\n- One tick works for both Put up and Vendor, and what you tick by hand can be vendored whatever your vendor rules say.\n- Loose materia can be vendored.\n- Settings > Dependencies says what AutoRetainer and MogVault are used for now."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.60/latest.zip",
+    "TestingChangelog": "0.70.60:\n- New theme: Dark Miku. Miku's teal and pink on a much darker teal.\n- New setting under Settings > General: Background. Pick what moves behind the windows: Drifting glow (as before), PS3 waves, Aurora, Particles, Aurora + particles, Grainient, Plasma, Iridescence, Heatwave, Light rays, Dark veil or Plain. They take their colours from your theme, except Iridescence.\n- Plain makes any theme flat, and Charcoal can have a background too now.\n- Reduce motion keeps the picture but stops it moving."
   }
 ]
