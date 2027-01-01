@@ -3,7 +3,7 @@
     "Author": "Nyx",
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
-    "AssemblyVersion": "0.70.59.0",
+    "AssemblyVersion": "0.70.61.0",
     "TestingAssemblyVersion": "0.70.61.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
@@ -17,9 +17,9 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798837885,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.59/latest.zip",
+    "LastUpdate": 1798839704,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
     "TestingChangelog": "0.70.61:\n- The crossed-out bell is red instead of yellow while Do not disturb is on, in every theme.\n- Warning text is red too. So are the prices that were amber to make you look twice.\n- Yellow stays for what isn't a warning: NPC labels, \"Test mode\" tags and bars."
   }
