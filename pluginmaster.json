@@ -4,7 +4,7 @@
     "Name": "CozyMarket",
     "InternalName": "MarketVoyager",
     "AssemblyVersion": "0.70.61.0",
-    "TestingAssemblyVersion": "0.70.61.0",
+    "TestingAssemblyVersion": "0.70.62.0",
     "Description": "Personal plugin.",
     "ApplicableVersion": "any",
     "Tags": [],
@@ -17,10 +17,10 @@
     "Punchline": "Personal plugin.",
     "AcceptsFeedback": true,
     "RepoUrl": "",
-    "LastUpdate": 1798839704,
+    "LastUpdate": 1798841475,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.61/latest.zip",
-    "TestingChangelog": "0.70.61:\n- The crossed-out bell is red instead of yellow while Do not disturb is on, in every theme.\n- Warning text is red too. So are the prices that were amber to make you look twice.\n- Yellow stays for what isn't a warning: NPC labels, \"Test mode\" tags and bars."
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/v0.70.62/latest.zip",
+    "TestingChangelog": "0.70.62:\n- Fixed: cancelling its own login. When a trip to another data center failed while the game was still logging your character out, CozyMarket took the game's \"Logging character out. Please wait to log in again.\" for an error and pressed its button once a second. That button is Cancel, so the game kept asking if you were certain you wished to leave the queue. Now it waits and presses nothing. This goes for shopping runs, deal runs and Swap & collect.\n- That wait has a limit: if the game is still logging the character out after 5 minutes, a run that's logging back in stops and tells you to log in by hand. Swap & collect keeps its limit of 8 minutes per character. The line to log in has no limit there, now in deal runs too.\n- Fixed: every failed trip was called congested. Lifestream changed the line it adds to the game's error, and CozyMarket took the new one to mean a full world. A character that's \"yet to log out\" now gets its 4 tries again, instead of the world being skipped at once and left out for half an hour. Only the game's own messages count as congested.\n- Deal runs recognise Lifestream's new line too, so they count failed tries again.\n- In French, a full world is no longer taken for the line to log in.\n- The log now says when CozyMarket presses a message box on the character screen, and when it's waiting there."
   }
 ]
