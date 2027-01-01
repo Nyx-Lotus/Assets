@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.2.0.0",
+    "TestingAssemblyVersion": "0.2.1.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.2.0/latest.zip",
-    "TestingChangelog": "0.2.0 - Select a loaded character and choose Put on look to preview clothing, features and dyes. Restore my look brings your appearance back. Requires Glamourer and Penumbra. Your sync services may share the preview. ZIP exports are unchanged.",
-    "LastUpdate": 1798846670
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.2.1/latest.zip",
+    "TestingChangelog": "0.2.1 - Put on look now reads rendered skin, hair, highlights and both eye colors, resolves shared skin textures and uses visible root scale when a temporary profile cannot be exported. The window checks colors, scale and detected skin texture paths after redraw. Individual bone changes can still differ.",
+    "LastUpdate": 1798847962
   }
 ]
