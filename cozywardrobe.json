@@ -4,7 +4,7 @@
     "Name": "CozyWardrobe",
     "InternalName": "CozyWardrobe",
     "AssemblyVersion": "0.0.0.0",
-    "Description": "Open /cw or /cozywardrobe to save, rename, wear and delete looks from loaded characters, or export a full look to MCDF or selected models to ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
+    "Description": "Open /cw or /cozywardrobe to save, rename, wear and delete looks from loaded characters, or export a full look to MCDF and single pieces to PMP or ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
     "ApplicableVersion": "any",
     "Tags": [
       "wardrobe",
@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.4.0.0",
+    "TestingAssemblyVersion": "0.5.0.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.4.0/latest.zip",
-    "TestingChangelog": "0.4.0 - Saved looks now show their mods to the people you sync with, even after you teleport away. Everyone wearing a look needs this version. All your characters share one list of saved looks, including ones saved before. You can delete saved looks, and export a full look to MCDF. New window with the themes from the other Cozy plugins.",
-    "LastUpdate": 1798854989
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.5.0/latest.zip",
+    "TestingChangelog": "0.5.0 - Export single pieces of a look as PMP mods for Penumbra. Keep your own body and skin while wearing a look. Your own modded emotes, poses and movement now keep playing while you wear a look, including emotes played by other plugins. Aurora and the other animated backgrounds from the Cozy plugins are in Settings.",
+    "LastUpdate": 1798856791
   }
 ]
