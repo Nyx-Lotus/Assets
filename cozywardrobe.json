@@ -4,7 +4,7 @@
     "Name": "CozyWardrobe",
     "InternalName": "CozyWardrobe",
     "AssemblyVersion": "0.0.0.0",
-    "Description": "Open /cw or /cozywardrobe to browse loaded characters, try on looks and save a local porting ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
+    "Description": "Open /cw or /cozywardrobe to save, rename and wear looks from loaded characters or export selected models to a local ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
     "ApplicableVersion": "any",
     "Tags": [
       "wardrobe",
@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.2.3.0",
+    "TestingAssemblyVersion": "0.3.0.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.2.3/latest.zip",
-    "TestingChangelog": "0.2.3 - Fixes Put on look stopping at the character colors warning. If advanced colors are unavailable, the outfit still applies with base game colors. Open CozyWardrobe with /cw or /cozywardrobe.",
-    "LastUpdate": 1798848767
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.3.0/latest.zip",
+    "TestingChangelog": "0.3.0 - Save a loaded look with a timestamp, rename it and switch between saved looks after the player leaves. Each character has a separate local library. Save only resources you have permission to keep.",
+    "LastUpdate": 1798849510
   }
 ]
