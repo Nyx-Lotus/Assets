@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.6.0.0",
+    "TestingAssemblyVersion": "0.6.1.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.6.0/latest.zip",
-    "TestingChangelog": "0.6.0 - Choose the body under a look: theirs, yours or any you have installed, with the best match first. Add any of your installed mods to a look. Copy a look's body scaling as a template. Fixes broken lashes on faces exported from saved looks, and missing nails and piercings. Pieces now say where they sit when it isn't their usual spot, like ears on a ring. To get someone's scaling, save their look again.",
-    "LastUpdate": 1798862119
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.6.1/latest.zip",
+    "TestingChangelog": "0.6.1 - Pick the options of a look's body and of each mod you add, with the cog next to it. They're kept per look, and Penumbra keeps its own. A worn look that uses your body or mods can now always be put on again. New in 0.6: choose the body under a look, add any installed mods, copy body scaling, and fixed lashes on exported faces.",
+    "LastUpdate": 1798862967
   }
 ]
