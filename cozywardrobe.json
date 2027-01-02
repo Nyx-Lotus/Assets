@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.5.0.0",
+    "TestingAssemblyVersion": "0.5.1.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.5.0/latest.zip",
-    "TestingChangelog": "0.5.0 - Export single pieces of a look as PMP mods for Penumbra. Keep your own body and skin while wearing a look. Your own modded emotes, poses and movement now keep playing while you wear a look, including emotes played by other plugins. Aurora and the other animated backgrounds from the Cozy plugins are in Settings.",
-    "LastUpdate": 1798856791
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.5.1/latest.zip",
+    "TestingChangelog": "0.5.1 - Fixes some emotes not playing for you while wearing a look, depending on the look's race. Your own animations now also win over ones captured with the look, and emotes should start sooner. New in 0.5: PMP export for single pieces, keeping your own body in a look, and animated backgrounds.",
+    "LastUpdate": 1798857954
   }
 ]
