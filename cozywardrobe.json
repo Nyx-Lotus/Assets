@@ -4,7 +4,7 @@
     "Name": "CozyWardrobe",
     "InternalName": "CozyWardrobe",
     "AssemblyVersion": "0.0.0.0",
-    "Description": "Open /cozywardrobe to browse loaded characters, select models and save a local porting ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
+    "Description": "Open /cw or /cozywardrobe to browse loaded characters, try on looks and save a local porting ZIP. Requires Penumbra. Only export work you own or have permission to use. Try-on requires Glamourer. Sync services may share appearance changes.",
     "ApplicableVersion": "any",
     "Tags": [
       "wardrobe",
@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.2.2.0",
+    "TestingAssemblyVersion": "0.2.3.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.2.2/latest.zip",
-    "TestingChangelog": "0.2.2 - Put on look now checks skeleton and physics dependencies, bone movement drivers and character-specific animations and effects observed while selected. Includes glasses and compatible same-job weapons. The status shows how many rig files loaded after redraw. Includes the 0.2.1 fixes for colors, root height and shared skin textures.",
-    "LastUpdate": 1798848292
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.2.3/latest.zip",
+    "TestingChangelog": "0.2.3 - Fixes Put on look stopping at the character colors warning. If advanced colors are unavailable, the outfit still applies with base game colors. Open CozyWardrobe with /cw or /cozywardrobe.",
+    "LastUpdate": 1798848767
   }
 ]
