@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.7.1.0",
+    "TestingAssemblyVersion": "0.7.2.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.7.1/latest.zip",
-    "TestingChangelog": "0.7.1 - Body detection now goes by the chest and legs only, so parts left over from another body don't count anymore. It also says when the chest and legs come from two bodies. Saved looks can be moved to another folder or drive: Settings > Saved looks > Move. Every copy is checked before the old one is deleted. A save that fails now cleans up after itself.",
-    "LastUpdate": 1798875053
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.7.2/latest.zip",
+    "TestingChangelog": "0.7.2 - Saving someone in the middle of a modded animation no longer fails because of one animation, effect or sound file. What can't be copied is left out, and the message says what kind of file it was and why. When a file the look needs can't be copied, the message now says that too.",
+    "LastUpdate": 1798879472
   }
 ]
