@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.6.1.0",
+    "TestingAssemblyVersion": "0.7.0.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.6.1/latest.zip",
-    "TestingChangelog": "0.6.1 - Pick the options of a look's body and of each mod you add, with the cog next to it. They're kept per look, and Penumbra keeps its own. A worn look that uses your body or mods can now always be put on again. New in 0.6: choose the body under a look, add any installed mods, copy body scaling, and fixed lashes on exported faces.",
-    "LastUpdate": 1798862967
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.7.0/latest.zip",
+    "TestingChangelog": "0.7.0 - Saved looks are grouped by character. Saves of one character now fill in each other's bare body: save someone once without a shirt, and their other looks have that chest when you take the shirt off. Each look says which parts are still missing. New saves get their character by themselves. For older ones, pick it in the new Character row.",
+    "LastUpdate": 1798866488
   }
 ]
