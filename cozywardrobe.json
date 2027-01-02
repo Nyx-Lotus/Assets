@@ -18,11 +18,11 @@
     "LoadPriority": 0,
     "Punchline": "Try on a visible outfit and prepare selected models for fitting.",
     "AcceptsFeedback": false,
-    "TestingAssemblyVersion": "0.3.0.0",
+    "TestingAssemblyVersion": "0.3.1.0",
     "IsTestingExclusive": true,
     "TestingDalamudApiLevel": 15,
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.3.0/latest.zip",
-    "TestingChangelog": "0.3.0 - Save a loaded look with a timestamp, rename it and switch between saved looks after the player leaves. Each character has a separate local library. Save only resources you have permission to keep.",
-    "LastUpdate": 1798849510
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Nyx-Lotus/assets/data/dist/cozywardrobe/v0.3.1/latest.zip",
+    "TestingChangelog": "0.3.1 - Saved looks include heel height. Try-on checks the lift after redraw, including built-in heights in older saved shoe models. Existing temporary offsets are preserved.",
+    "LastUpdate": 1798849913
   }
 ]
